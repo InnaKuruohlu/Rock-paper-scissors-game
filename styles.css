@@ -1,0 +1,82 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(25, 25, 25);
+  color: white;
+  font-family: Arial;
+}
+
+.game-container{
+  text-align: center;
+}
+
+.buttons-container{
+  display: felx;
+  justify-content: center;
+  gap: 15px;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.instructions {
+  font-size: 16px;
+  margin-bottom: 35px;
+  color: #333;
+  font-weight: 500;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.instructions strong {
+  color: #007BFF;
+}
+
+.move-icon {
+  height: 50px;
+}
+
+.move-button {
+  background-color: transparent;
+  border: 3px solid white;
+  width: 120px;
+  height: 120px;
+  border-radius: 60px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.result {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 50px;
+}
+
+.score {
+  margin-top: 60px;
+}
+
+.reset-score-button,
+.auto-play-button {
+  background-color: white;
+  border: none;
+  font-size: 15px;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+.reset-score-button{
+  margin-right: 5px;
+}
+
+.auto-play-button {
+  margin-left: 5px;
+}
